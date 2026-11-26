@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# VitePress build & cache outputs
+docs/.vitepress/dist/
+docs/.vitepress/cache/
+
+# Local environment & secrets
+.env
+.env.*
+!.env.example
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+.vscode/*
+!.vscode/extensions.json

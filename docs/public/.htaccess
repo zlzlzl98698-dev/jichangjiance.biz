@@ -1,0 +1,78 @@
+# Apache 静态部署配置 - jichangjiance.biz
+# 配合 VitePress cleanUrls: true 静态输出使用
+Options -Indexes
+DirectoryIndex index.html
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # 1. 强制 HTTPS 与非 www 主域名规范重定向
+  RewriteCond %{HTTPS} !=on [OR]
+  RewriteCond %{HTTP_HOST} ^www\.jichangjiance\.biz$ [NC]
+  RewriteRule ^ https://jichangjiance.biz%{REQUEST_URI} [R=301,L]
+
+  # 2. 常见旧路径规范化跳转示例（若无对应迁移请勿添加通配200规则）
+  RewriteRule ^guide/?(.*)$ /guides/$1 [R=301,L]
+  RewriteRule ^risks/?(.*)$ /risk/$1 [R=301,L]
+  RewriteRule ^ai-streaming/?(.*)$ /services/$1 [R=301,L]
+
+  # 3. 强制目录路径统一携带尾斜杠（301 规范化重定向，避免无斜杠双 200 重复）
+  RewriteCond %{REQUEST_URI} !/$
+  RewriteCond %{REQUEST_FILENAME}/index.html -f
+  RewriteRule ^(.+)$ /$1/ [R=301,L]
+
+  # 4. 如果请求已匹配真实文件或带尾斜杠目录 index.html，直接提供静态资源
+  RewriteCond %{REQUEST_FILENAME} -f [OR]
+  RewriteCond %{REQUEST_FILENAME}/index.html -f
+  RewriteRule ^ - [L]
+
+  # 4. 针对 cleanUrls: true 解析对应的 .html 静态文件（如 /brands/guangsuyun -> /brands/guangsuyun.html）
+  RewriteCond %{REQUEST_URI} ^/(.+?)/?$
+  RewriteCond %{DOCUMENT_ROOT}/%1.html -f
+  RewriteRule ^(.+?)/?$ /$1.html [L]
+</IfModule>
+
+# 5. 严格返回真实 404 状态码，绝不使用将不存在路径返回首页 200 的 SPA 通配规则
+ErrorDocument 404 /404.html
+
+# 6. MIME 类型补全
+<IfModule mod_mime.c>
+  AddType application/xml .xml
+  AddType application/rss+xml .rss
+  AddType application/json .json
+  AddType image/webp .webp
+  AddType image/svg+xml .svg
+  AddType font/woff2 .woff2
+</IfModule>
+
+# 7. Brotli / Gzip 压缩
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/css text/javascript application/javascript application/json application/xml application/rss+xml image/svg+xml
+</IfModule>
+
+<IfModule mod_brotli.c>
+  AddOutputFilterByType BROTLI_COMPRESS text/html text/plain text/css text/javascript application/javascript application/json application/xml application/rss+xml image/svg+xml
+</IfModule>
+
+# 8. 静态资源缓存策略
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/html "access plus 10 minutes"
+  ExpiresByType application/xml "access plus 1 hour"
+  ExpiresByType text/css "access plus 1 year"
+  ExpiresByType application/javascript "access plus 1 year"
+  ExpiresByType image/png "access plus 6 months"
+  ExpiresByType image/jpeg "access plus 6 months"
+  ExpiresByType image/webp "access plus 6 months"
+  ExpiresByType image/svg+xml "access plus 6 months"
+  ExpiresByType font/woff2 "access plus 1 year"
+</IfModule>
+
+# 9. 安全与索引响应头（注意不注入全局 noindex）
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+  <FilesMatch "\.(html)$">
+    Header set Cache-Control "public, max-age=600, must-revalidate"
+  </FilesMatch>
+</IfModule>

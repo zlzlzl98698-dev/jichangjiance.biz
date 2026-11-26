@@ -1,0 +1,29 @@
+{
+  "name": "jichangjiance-biz",
+  "version": "1.0.0",
+  "private": true,
+  "description": "机场检测 (jichangjiance.biz) - 网络检测实验室、性能测试数据库、多级技术文档与品牌深度评测平台",
+  "type": "module",
+  "scripts": {
+    "dev": "vitepress dev docs",
+    "build": "vitepress build docs",
+    "preview": "vitepress preview docs",
+    "typecheck": "tsc --noEmit",
+    "audit:links": "tsx scripts/audit-links.ts",
+    "audit:keywords": "tsx scripts/audit-keywords.ts",
+    "audit:brands": "tsx scripts/audit-brands.ts",
+    "audit:quality": "tsx scripts/audit-quality.ts",
+    "generate:reports": "tsx scripts/generate-reports.ts",
+    "verify": "npm run typecheck && npm run audit:brands && npm run audit:keywords && npm run build && npm run audit:links && npm run audit:quality"
+  },
+  "dependencies": {
+    "vitepress": "^1.6.3",
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "sharp": "^0.35.5",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

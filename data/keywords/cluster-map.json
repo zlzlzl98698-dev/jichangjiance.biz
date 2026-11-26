@@ -1,0 +1,334 @@
+{
+  "推荐决策与评估指标": {
+    "pillar": "/recommend/",
+    "parentTopic": "/recommend/ranking/",
+    "articles": [
+      "机场推荐应该看哪些核心指标：延迟、倍率、节点池与客户端生态拆解 (/recommend/ranking/airport-selection-metrics/) [published]"
+    ],
+    "brands": [
+      "guangsuyun",
+      "xingdaomeng",
+      "wuyou",
+      "feimao"
+    ]
+  },
+  "容灾双备与多端场景": {
+    "pillar": "/recommend/",
+    "parentTopic": "/recommend/beginner-friendly/",
+    "articles": [
+      "多设备用户与防断连双备份策略：主力月付 + 永久不限时组合实战 (/recommend/beginner-friendly/dual-redundancy-profile/) [published]"
+    ],
+    "brands": [
+      "guangsuyun",
+      "xingdaomeng",
+      "weitu",
+      "yifan",
+      "ermao"
+    ]
+  },
+  "高性价比月付门槛筛选": {
+    "pillar": "/pricing/",
+    "parentTopic": "/pricing/cheap-airports/",
+    "articles": [
+      "20 元以内月付机场怎么选：真月付门槛、流量配额与实测档案对照 (/pricing/cheap-airports/under-20-monthly-airports/) [published]"
+    ],
+    "brands": [
+      "wuyou",
+      "jilian",
+      "weitu",
+      "ermao",
+      "yifan",
+      "guangsuyun"
+    ]
+  },
+  "倍率与单位流量成本": {
+    "pillar": "/pricing/",
+    "parentTopic": "/pricing/cost-per-gb/",
+    "articles": [
+      "机场流量倍率怎么算：1x vs 高倍率差异与 100GB/300GB 实际可用估算 (/pricing/cost-per-gb/traffic-multiplier-math/) [published]"
+    ],
+    "brands": [
+      "guangsuyun",
+      "xingdaomeng",
+      "ermao",
+      "wuyou",
+      "weitu",
+      "muguang"
+    ]
+  },
+  "VPN 与代理共存隔离": {
+    "pillar": "/vpn/",
+    "parentTopic": "/vpn/vpn-vs-proxy/",
+    "articles": [
+      "公司内网 VPN 与代理客户端（Clash/TUN）冲突原理及双线共存设置指南 (/vpn/vpn-vs-proxy/enterprise-vpn-coexistence/) [published]"
+    ],
+    "brands": [
+      "guangsuyun",
+      "yifan"
+    ]
+  },
+  "桌面 Mihomo 核心实战配置": {
+    "pillar": "/clients/",
+    "parentTopic": "/clients/clash-verge-rev/",
+    "articles": [
+      "Clash Verge Rev 2026 完整使用教程：官方源防伪、订阅导入与 TUN 服务模式开启 (/clients/clash-verge-rev/import-subscription-and-tun/) [published]"
+    ],
+    "brands": [
+      "guangsuyun",
+      "yifan",
+      "jilian",
+      "guangnian"
+    ]
+  },
+  "v2rayN 多核协同实操": {
+    "pillar": "/clients/",
+    "parentTopic": "/clients/v2rayn/",
+    "articles": [
+      "v2rayN 订阅导入与多核心切换指南：Xray-core vs Mihomo vs sing-box 怎么配合 (/clients/v2rayn/import-and-core-setup/) [published]"
+    ],
+    "brands": [
+      "guangsuyun",
+      "yifan"
+    ]
+  },
+  "iOS 正版安全配置与排障": {
+    "pillar": "/clients/",
+    "parentTopic": "/clients/shadowrocket/",
+    "articles": [
+      "Shadowrocket（小火箭）iOS 添加订阅与连不上排查：从外区安全装机到真联通测试 (/clients/shadowrocket/iphone-setup-and-timeout/) [published]"
+    ],
+    "brands": [
+      "guangsuyun",
+      "yifan",
+      "tiziyun"
+    ]
+  },
+  "ChatGPT 访问阻断与节点优选": {
+    "pillar": "/services/",
+    "parentTopic": "/services/chatgpt/",
+    "articles": [
+      "ChatGPT 无法访问与提示「地区不支持」怎么办：从节点地区切换、Cookie 清理到分流绑定 (/services/chatgpt/region-not-supported-fix/) [published]"
+    ],
+    "brands": [
+      "guangsuyun",
+      "wuyou",
+      "u1s1"
+    ]
+  },
+  "Netflix 风控机制与区域识别": {
+    "pillar": "/services/",
+    "parentTopic": "/services/netflix/",
+    "articles": [
+      "Netflix 自制剧 vs 完整区域解锁区别解析：如何看懂实测截图与区属漂移 (/services/netflix/originals-vs-full-unlock/) [published]"
+    ],
+    "brands": [
+      "wuyou",
+      "guangsuyun"
+    ]
+  },
+  "三网路由差异与跨省光距": {
+    "pillar": "/network/",
+    "parentTopic": "/network/peak-hours/",
+    "articles": [
+      "不同运营商为什么测试机场结果差 60ms？三网物理光距与深港入口实证对比 (/network/peak-hours/isp-routing-latency-gap/) [published]"
+    ],
+    "brands": [
+      "guangsuyun",
+      "wuyou",
+      "u1s1"
+    ]
+  },
+  "线路真伪鉴定与出口 IP 属性": {
+    "pillar": "/network/",
+    "parentTopic": "/network/line-authenticity/",
+    "articles": [
+      "原生 IP 和机房 IP 有什么区别？三招识破未经验证的 IEPL 专线宣传 (/network/line-authenticity/native-ip-vs-dedicated-line/) [published]"
+    ],
+    "brands": [
+      "guangsuyun",
+      "xingdaomeng",
+      "u1s1",
+      "yinxingren"
+    ]
+  },
+  "分流策略模式与日常规范": {
+    "pillar": "/guides/",
+    "parentTopic": "/guides/clash-rules/",
+    "articles": [
+      "Clash 规则模式（Rule）与全局模式（Global）区别：什么时候该切换哪一种？ (/guides/clash-rules/rule-mode-vs-global-mode/) [published]"
+    ],
+    "brands": [
+      "guangsuyun",
+      "yifan"
+    ]
+  },
+  "假连接与本地网关中断诊断": {
+    "pillar": "/troubleshooting/",
+    "parentTopic": "/troubleshooting/node-timeout/",
+    "articles": [
+      "节点连接成功（测速绿色）但打不开网页怎么办？六步精准排障清单 (/troubleshooting/node-timeout/connected-but-no-internet/) [published]"
+    ],
+    "brands": []
+  },
+  "订阅下发内容为空与格式错误": {
+    "pillar": "/troubleshooting/",
+    "parentTopic": "/troubleshooting/subscription-failed/",
+    "articles": [
+      "订阅链接返回 200 状态但节点列表为空怎么办？五类隐藏原因与恢复步骤 (/troubleshooting/subscription-failed/empty-response-200-ok/) [published]"
+    ],
+    "brands": [
+      "feimao",
+      "wuyou",
+      "yinxingren",
+      "sogo",
+      "quanqiu",
+      "guangsuyun"
+    ]
+  },
+  "官网防伪与停服交叉证据界定": {
+    "pillar": "/risk/",
+    "parentTopic": "/risk/exit-scam/",
+    "articles": [
+      "如何判断机场官网真伪，并严格区分「临时维护换域名」与「实质停服跑路」 (/risk/exit-scam/verify-official-domain-and-status/) [published]"
+    ],
+    "brands": [
+      "yunjiexian",
+      "huanqiuti",
+      "guangsuyun",
+      "xingdaomeng",
+      "wuyou"
+    ]
+  },
+  "预算分级选型": {
+    "pillar": "/pricing/",
+    "parentTopic": "/pricing/cheap-airports/",
+    "articles": [
+      "10 元左右机场套餐怎么选：轻量年付限制与流量底线实算 (/pricing/cheap-airports/10-yuan-budget-guide/) [published]"
+    ],
+    "brands": [
+      "guangsuyun",
+      "xingdaomeng",
+      "feimao",
+      "wuyou"
+    ]
+  },
+  "极低价盘经济学与风险": {
+    "pillar": "/pricing/",
+    "parentTopic": "/pricing/one-yuan-airports/",
+    "articles": [
+      "一元机场与一分机场适合长期做主力吗？从带宽成本拆解五项典型限制 (/pricing/one-yuan-airports/long-term-usability-audit/) [published]"
+    ],
+    "brands": [
+      "dalaoyun",
+      "shandianshu"
+    ]
+  },
+  "优惠码规则与版本冲突": {
+    "pillar": "/brands/",
+    "parentTopic": "/risk/avoid-pitfalls/",
+    "articles": [
+      "机场优惠码无法使用常见五种原因：以特价年付、永久包与周期门槛为例 (/pricing/monthly-vs-annual/coupon-restrictions-explained/) [published]"
+    ],
+    "brands": [
+      "guangsuyun",
+      "firefly",
+      "muguang",
+      "yinxingren"
+    ]
+  },
+  "客户端生态路线抉择": {
+    "pillar": "/clients/",
+    "parentTopic": "/clients/",
+    "articles": [
+      "机场自研专属客户端 vs 第三方通用客户端：省心程度、安全性与软路由自由度对比 (/clients/windows/dedicated-app-vs-third-party-clients/) [published]"
+    ],
+    "brands": [
+      "guangsuyun",
+      "feimao",
+      "wuyou",
+      "yinxingren",
+      "tiziyun"
+    ]
+  },
+  "桌面 Mihomo 客户端选型": {
+    "pillar": "/clients/",
+    "parentTopic": "/clients/flclash/",
+    "articles": [
+      "FlClash 与 Clash Verge Rev 横向对比：跨五端 UI 一致性 vs 覆写增强能力 (/clients/flclash/flclash-vs-clash-verge-rev/) [published]"
+    ],
+    "brands": []
+  },
+  "核心架构演进科普": {
+    "pillar": "/clients/",
+    "parentTopic": "/clients/mihomo/",
+    "articles": [
+      "Mihomo 和原版 Clash 有什么关系？从停更归档到当代生态的内核演化梳理 (/clients/mihomo/mihomo-and-clash-history/) [published]"
+    ],
+    "brands": []
+  },
+  "Claude 风控自保与分流": {
+    "pillar": "/services/",
+    "parentTopic": "/services/claude/",
+    "articles": [
+      "Claude 连接失败与防封排查指南：从禁止自动测速切线到无痕会话固化 (/services/claude/connection-failed-and-anti-ban/) [published]"
+    ],
+    "brands": [
+      "ermao",
+      "sogo",
+      "yinxingren",
+      "sujie",
+      "kexin"
+    ]
+  },
+  "Gemini 地区解锁调优": {
+    "pillar": "/services/",
+    "parentTopic": "/services/gemini/",
+    "articles": [
+      "Gemini 出现 Something went wrong 怎么办？结合 62 节点实测锁定新加坡/美西节点 (/services/gemini/something-went-wrong-fix/) [published]"
+    ],
+    "brands": [
+      "guangsuyun",
+      "ermao"
+    ]
+  },
+  "移动端保活设置": {
+    "pillar": "/vpn/",
+    "parentTopic": "/vpn/mobile-desktop-vpn/",
+    "articles": [
+      "手机代理与 VPN 熄屏后频繁自动断开？Android 电池白名单与 iOS 内存策略设置 (/vpn/mobile-desktop-vpn/mobile-auto-disconnect-fix/) [published]"
+    ],
+    "brands": []
+  },
+  "亚太主力落地区域分工": {
+    "pillar": "/network/",
+    "parentTopic": "/network/hong-kong/",
+    "articles": [
+      "香港节点与日本节点怎么选？延迟差值（22ms vs 55ms）与 AI 解锁兼容性对比 (/network/hong-kong/hk-vs-jp-routing-guide/) [published]"
+    ],
+    "brands": [
+      "guangsuyun",
+      "wuyou",
+      "xingdaomeng",
+      "feimao"
+    ]
+  },
+  "实验室补测公开计划": {
+    "pillar": "/recommend/",
+    "parentTopic": "/recommend/ranking/",
+    "articles": [
+      "待核实机场（Not Tested 组）补测标准与当前数据缺口跟踪清单 (/recommend/ranking/pending-brands-audit-queue/) [needs-data]"
+    ],
+    "brands": [
+      "dalaoyun",
+      "yinxingren",
+      "shandianshu",
+      "yunjiexian",
+      "liulianyun",
+      "shenxing",
+      "huanqiuti",
+      "tiziyun",
+      "langwang",
+      "edgenova"
+    ]
+  }
+}

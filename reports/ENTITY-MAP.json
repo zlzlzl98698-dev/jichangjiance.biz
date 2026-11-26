@@ -1,0 +1,6103 @@
+{
+  "generatedAt": "2026-11-25",
+  "site": "https://jichangjiance.biz",
+  "counts": {
+    "brands": 31,
+    "clients": 23,
+    "tests": 25,
+    "risks": 6,
+    "relations": 686
+  },
+  "entities": {
+    "brands": [
+      {
+        "id": "guangsuyun",
+        "name": "光速云",
+        "aliases": [
+          "LightSpeed",
+          "GSY"
+        ],
+        "slug": "guangsuyun",
+        "url": "/brands/guangsuyun/",
+        "dataStatus": "measured",
+        "protocols": [
+          "VLESS",
+          "Shadowsocks（2026-08-11历史测速图显示）"
+        ],
+        "lineTypes": [
+          "IEPL 专线",
+          "企业级内网专线",
+          "IPLC（极速版/定制版资料标注）",
+          "隧道中转结合"
+        ],
+        "nodeRegions": [
+          "香港×20",
+          "台湾×5",
+          "日本×10",
+          "新加坡×10",
+          "美国×10",
+          "马来西亚×2",
+          "英国",
+          "法国",
+          "德国",
+          "土耳其",
+          "泰国",
+          "巴西"
+        ]
+      },
+      {
+        "id": "muguang",
+        "name": "暮光加速",
+        "aliases": [
+          "muguang",
+          "暮光网络",
+          "Twilight"
+        ],
+        "slug": "muguang",
+        "url": "/brands/muguang/",
+        "dataStatus": "historical",
+        "protocols": [
+          "待核实（原文未明确协议名称，总表曾注无明确独有卖点）"
+        ],
+        "lineTypes": [
+          "BGP 智能调度",
+          "专线级出口（品牌资料）"
+        ],
+        "nodeRegions": [
+          "香港",
+          "台湾",
+          "新加坡",
+          "日本",
+          "美国"
+        ]
+      },
+      {
+        "id": "feimao",
+        "name": "飞猫云",
+        "aliases": [
+          "feimao",
+          "FlyCat"
+        ],
+        "slug": "feimao",
+        "url": "/brands/feimao/",
+        "dataStatus": "measured",
+        "protocols": [
+          "Shadowsocks（2026-08-11实测图显示）"
+        ],
+        "lineTypes": [
+          "未主打顶级专线，定位轻快连接与常规节点覆盖（资料说明）"
+        ],
+        "nodeRegions": [
+          "香港",
+          "台湾",
+          "新加坡",
+          "日本",
+          "美国（亚太与欧美常见地区）"
+        ]
+      },
+      {
+        "id": "weifeng",
+        "name": "微风网络",
+        "aliases": [
+          "weifeng",
+          "Breezenet"
+        ],
+        "slug": "weifeng",
+        "url": "/brands/weifeng/",
+        "dataStatus": "measured",
+        "protocols": [
+          "VLESS（品牌资料）",
+          "Shadowsocks（2026-08-11测速截图显示）"
+        ],
+        "lineTypes": [
+          "IEPL 专线",
+          "多地原生 IP 节点（资料宣称）"
+        ],
+        "nodeRegions": [
+          "香港",
+          "台湾",
+          "新加坡",
+          "日本",
+          "美国"
+        ]
+      },
+      {
+        "id": "dalaoyun",
+        "name": "大佬云",
+        "aliases": [
+          "dalaoyun"
+        ],
+        "slug": "dalaoyun",
+        "url": "/brands/dalaoyun/",
+        "dataStatus": "not-tested",
+        "protocols": [
+          "VLESS"
+        ],
+        "lineTypes": [
+          "IEPL 专线（品牌资料）"
+        ],
+        "nodeRegions": [
+          "待核实（原始资料未展开地区节点表）"
+        ]
+      },
+      {
+        "id": "xingdaomeng",
+        "name": "星岛梦",
+        "aliases": [
+          "xingdaomeng",
+          "StarDream"
+        ],
+        "slug": "xingdaomeng",
+        "url": "/brands/xingdaomeng/",
+        "dataStatus": "measured",
+        "protocols": [
+          "Trojan（介绍段）",
+          "Shadowsocks（2026-08-11测速图显示）"
+        ],
+        "lineTypes": [
+          "IEPL 专线（1 倍流量）"
+        ],
+        "nodeRegions": [
+          "香港",
+          "台湾",
+          "日本",
+          "美国",
+          "新加坡",
+          "韩国",
+          "东南亚等"
+        ]
+      },
+      {
+        "id": "yinxingren",
+        "name": "隐形人",
+        "aliases": [
+          "yinxingren",
+          "Invisible"
+        ],
+        "slug": "yinxingren",
+        "url": "/brands/yinxingren/",
+        "dataStatus": "not-tested",
+        "protocols": [
+          "未标注（官方闭源专属客户端承载）"
+        ],
+        "lineTypes": [
+          "企业级 IPLC 专线直连（品牌资料宣称）"
+        ],
+        "nodeRegions": [
+          "香港",
+          "日本",
+          "美国",
+          "新加坡",
+          "台湾"
+        ]
+      },
+      {
+        "id": "ermao",
+        "name": "二猫云",
+        "aliases": [
+          "ermao",
+          "2mao"
+        ],
+        "slug": "ermao",
+        "url": "/brands/ermao/",
+        "dataStatus": "measured",
+        "protocols": [
+          "VLESS（介绍段）",
+          "Shadowsocks（2026-08-11测速图显示）"
+        ],
+        "lineTypes": [
+          "全线 IEPL 专线"
+        ],
+        "nodeRegions": [
+          "香港",
+          "台湾",
+          "日本",
+          "美国",
+          "新加坡（介绍文案曾称缺少新加坡，但 10-19 测速表有 SG 数据）"
+        ]
+      },
+      {
+        "id": "wuyou",
+        "name": "无忧链接",
+        "aliases": [
+          "wuyou",
+          "无忧",
+          "WorryFree"
+        ],
+        "slug": "wuyou",
+        "url": "/brands/wuyou/",
+        "dataStatus": "measured",
+        "protocols": [
+          "VLESS（2026-07-18 MiaoKo 50节点实测截图）"
+        ],
+        "lineTypes": [
+          "全线无倍率（1倍）、跨区直连定位"
+        ],
+        "nodeRegions": [
+          "香港×15",
+          "新加坡×10",
+          "日本×10",
+          "台湾×5",
+          "美国×10（由 2026-07-18 50节点截图统计）"
+        ]
+      },
+      {
+        "id": "weitu",
+        "name": "唯兔云",
+        "aliases": [
+          "weitu",
+          "V2云"
+        ],
+        "slug": "weitu",
+        "url": "/brands/weitu/",
+        "dataStatus": "measured",
+        "protocols": [
+          "Trojan（介绍段）",
+          "Shadowsocks（2026-08-11测速图显示）"
+        ],
+        "lineTypes": [
+          "IPLC 专线（1 倍流量）",
+          "三网优化 + 智能负载均衡（总表卖点）"
+        ],
+        "nodeRegions": [
+          "香港",
+          "台湾",
+          "新加坡",
+          "日本",
+          "美国（总表称 60+ 节点）"
+        ]
+      },
+      {
+        "id": "firefly",
+        "name": "Firefly",
+        "aliases": [
+          "Firefly 萤火虫",
+          "飞为",
+          "firefly"
+        ],
+        "slug": "firefly",
+        "url": "/brands/firefly/",
+        "dataStatus": "historical",
+        "protocols": [
+          "VLESS"
+        ],
+        "lineTypes": [
+          "IPLC 专线（品牌资料）",
+          "原生 IP 节点"
+        ],
+        "nodeRegions": [
+          "香港",
+          "台湾",
+          "新加坡",
+          "日本",
+          "美国"
+        ]
+      },
+      {
+        "id": "yuzhou",
+        "name": "宇宙云",
+        "aliases": [
+          "yuzhou",
+          "YuZhou"
+        ],
+        "slug": "yuzhou",
+        "url": "/brands/yuzhou/",
+        "dataStatus": "partial",
+        "protocols": [
+          "VLESS（2026-08-11 测速截图 & 较早期资料）"
+        ],
+        "lineTypes": [
+          "三网优化 / 智能负载均衡（历史资料）；总表亦列 IEPL+VLESS+自研客户端"
+        ],
+        "nodeRegions": [
+          "待补充详细地区（总表提及 60+ 节点）"
+        ]
+      },
+      {
+        "id": "u1s1",
+        "name": "U1S1",
+        "aliases": [
+          "u1s1",
+          "有一说一"
+        ],
+        "slug": "u1s1",
+        "url": "/brands/u1s1/",
+        "dataStatus": "measured",
+        "protocols": [
+          "Shadowsocks（2026-08-11测速图显示）"
+        ],
+        "lineTypes": [
+          "IPLC 专线（品牌资料）"
+        ],
+        "nodeRegions": [
+          "香港",
+          "台湾",
+          "新加坡",
+          "日本",
+          "美国"
+        ]
+      },
+      {
+        "id": "lingmao",
+        "name": "灵猫网络",
+        "aliases": [
+          "lingmao",
+          "灵猫",
+          "CivetNet"
+        ],
+        "slug": "lingmao",
+        "url": "/brands/lingmao/",
+        "dataStatus": "measured",
+        "protocols": [
+          "Shadowsocks（2026-08-11测速图显示；卡片标协议未注明）"
+        ],
+        "lineTypes": [
+          "中转优化线路（介绍段明确）"
+        ],
+        "nodeRegions": [
+          "香港",
+          "台湾",
+          "新加坡",
+          "日本",
+          "美国"
+        ]
+      },
+      {
+        "id": "jilian",
+        "name": "极连云",
+        "aliases": [
+          "jilian"
+        ],
+        "slug": "jilian",
+        "url": "/brands/jilian/",
+        "dataStatus": "measured",
+        "protocols": [
+          "Shadowsocks（2026-08-11 测速图显示；文本未注具体协议）"
+        ],
+        "lineTypes": [
+          "IEPL 专线（品牌资料）"
+        ],
+        "nodeRegions": [
+          "待核实完整地区列表（详见测速图内节点）"
+        ]
+      },
+      {
+        "id": "guangnian",
+        "name": "光年梯",
+        "aliases": [
+          "guangnian",
+          "LightYear"
+        ],
+        "slug": "guangnian",
+        "url": "/brands/guangnian/",
+        "dataStatus": "measured",
+        "protocols": [
+          "VLESS（品牌资料）",
+          "Shadowsocks（2026-08-11 测速图显示）"
+        ],
+        "lineTypes": [
+          "IEPL 专线（品牌资料）"
+        ],
+        "nodeRegions": [
+          "待核实完整地区清单（详见 08-11 测速截图）"
+        ]
+      },
+      {
+        "id": "yifan",
+        "name": "一翻云",
+        "aliases": [
+          "yifan",
+          "1fly",
+          "1FLYYUN"
+        ],
+        "slug": "yifan",
+        "url": "/brands/yifan/",
+        "dataStatus": "measured",
+        "protocols": [
+          "Hysteria 2",
+          "VLESS-Reality",
+          "Shadowsocks"
+        ],
+        "lineTypes": [
+          "全节点 IEPL 物理专线 + 原生住宅 IP（品牌资料）"
+        ],
+        "nodeRegions": [
+          "香港",
+          "台湾",
+          "新加坡",
+          "日本",
+          "美国"
+        ]
+      },
+      {
+        "id": "sogo",
+        "name": "SOGO 云",
+        "aliases": [
+          "sogo",
+          "Sogo云",
+          "SOGO狗云"
+        ],
+        "slug": "sogo",
+        "url": "/brands/sogo/",
+        "dataStatus": "measured",
+        "protocols": [
+          "VLESS（品牌资料）",
+          "Shadowsocks（2026-08-11 测速图显示）"
+        ],
+        "lineTypes": [
+          "全线 IEPL 专线 + 三网 BGP 优化"
+        ],
+        "nodeRegions": [
+          "香港",
+          "台湾",
+          "日本",
+          "新加坡",
+          "美国",
+          "韩国等 15 个国家和地区"
+        ]
+      },
+      {
+        "id": "kexin",
+        "name": "可信云",
+        "aliases": [
+          "kexin",
+          "Kosing"
+        ],
+        "slug": "kexin",
+        "url": "/brands/kexin/",
+        "dataStatus": "measured",
+        "protocols": [
+          "VLESS（品牌资料）",
+          "Shadowsocks（08-11 测速图显示）"
+        ],
+        "lineTypes": [
+          "IEPL 专线（品牌资料）"
+        ],
+        "nodeRegions": [
+          "待核实完整地区列表（详见测速图）"
+        ]
+      },
+      {
+        "id": "sujie",
+        "name": "速界",
+        "aliases": [
+          "sujie",
+          "SpeedWorld"
+        ],
+        "slug": "sujie",
+        "url": "/brands/sujie/",
+        "dataStatus": "measured",
+        "protocols": [
+          "VLESS（品牌资料）",
+          "Shadowsocks（2026-08-11 测速图显示）"
+        ],
+        "lineTypes": [
+          "IEPL 专线（品牌资料）"
+        ],
+        "nodeRegions": [
+          "待核实完整地区列表（详见测速图）"
+        ]
+      },
+      {
+        "id": "shanyue",
+        "name": "闪跃",
+        "aliases": [
+          "shanyue",
+          "FlashLeap"
+        ],
+        "slug": "shanyue",
+        "url": "/brands/shanyue/",
+        "dataStatus": "historical",
+        "protocols": [
+          "未标注（专属客户端闭源承载）"
+        ],
+        "lineTypes": [
+          "纯 IPLC 专线 + 骨干网接入（品牌资料）"
+        ],
+        "nodeRegions": [
+          "香港",
+          "台湾",
+          "新加坡",
+          "日本",
+          "美国"
+        ]
+      },
+      {
+        "id": "quanqiu",
+        "name": "全球云",
+        "aliases": [
+          "quanqiu",
+          "GlobalCloud"
+        ],
+        "slug": "quanqiu",
+        "url": "/brands/quanqiu/",
+        "dataStatus": "measured",
+        "protocols": [
+          "Trojan",
+          "Shadowsocks"
+        ],
+        "lineTypes": [
+          "IPLC / IEPL 专线中转",
+          "BGP 智能优化"
+        ],
+        "nodeRegions": [
+          "香港",
+          "台湾",
+          "新加坡",
+          "日本",
+          "美国等全球 60+ 节点"
+        ]
+      },
+      {
+        "id": "shandianshu",
+        "name": "闪电鼠",
+        "aliases": [
+          "shandianshu"
+        ],
+        "slug": "shandianshu",
+        "url": "/brands/shandianshu/",
+        "dataStatus": "not-tested",
+        "protocols": [
+          "VLESS"
+        ],
+        "lineTypes": [
+          "IEPL 专线（品牌资料）"
+        ],
+        "nodeRegions": [
+          "待核实（原文未展开节点地区清单）"
+        ]
+      },
+      {
+        "id": "yunjiexian",
+        "name": "云界线",
+        "aliases": [
+          "yunjiexian"
+        ],
+        "slug": "yunjiexian",
+        "url": "/brands/yunjiexian/",
+        "dataStatus": "not-tested",
+        "protocols": [
+          "VLESS"
+        ],
+        "lineTypes": [
+          "IEPL 专线（品牌资料）"
+        ],
+        "nodeRegions": [
+          "待核实"
+        ]
+      },
+      {
+        "id": "liulianyun",
+        "name": "榴莲云",
+        "aliases": [
+          "liulianyun"
+        ],
+        "slug": "liulianyun",
+        "url": "/brands/liulianyun/",
+        "dataStatus": "not-tested",
+        "protocols": [
+          "待核实（品牌资料未统一提供协议类型）"
+        ],
+        "lineTypes": [
+          "IEPL 专线（品牌资料）"
+        ],
+        "nodeRegions": [
+          "待核实"
+        ]
+      },
+      {
+        "id": "shenxing",
+        "name": "神行加速",
+        "aliases": [
+          "shenxing"
+        ],
+        "slug": "shenxing",
+        "url": "/brands/shenxing/",
+        "dataStatus": "not-tested",
+        "protocols": [
+          "VLESS"
+        ],
+        "lineTypes": [
+          "IEPL 专线（品牌资料）"
+        ],
+        "nodeRegions": [
+          "待核实"
+        ]
+      },
+      {
+        "id": "huanqiuti",
+        "name": "环球梯",
+        "aliases": [
+          "huanqiuti"
+        ],
+        "slug": "huanqiuti",
+        "url": "/brands/huanqiuti/",
+        "dataStatus": "not-tested",
+        "protocols": [
+          "VLESS"
+        ],
+        "lineTypes": [
+          "IEPL 专线（品牌资料）"
+        ],
+        "nodeRegions": [
+          "待核实"
+        ]
+      },
+      {
+        "id": "tiziyun",
+        "name": "梯子云",
+        "aliases": [
+          "tiziyun",
+          "LadderCloud"
+        ],
+        "slug": "tiziyun",
+        "url": "/brands/tiziyun/",
+        "dataStatus": "not-tested",
+        "protocols": [
+          "VLESS"
+        ],
+        "lineTypes": [
+          "IEPL 专线（品牌资料）"
+        ],
+        "nodeRegions": [
+          "香港",
+          "日本",
+          "新加坡",
+          "美国",
+          "台湾（标称 60+ 节点）"
+        ]
+      },
+      {
+        "id": "lingdong",
+        "name": "灵动云",
+        "aliases": [
+          "lingdong"
+        ],
+        "slug": "lingdong",
+        "url": "/brands/lingdong/",
+        "dataStatus": "historical",
+        "protocols": [
+          "VLESS（实测标注）",
+          "Trojan（站点页面文案混提 VLESS/Trojan）"
+        ],
+        "lineTypes": [
+          "IEPL / VLESS 专线（截图标注 IEPL）"
+        ],
+        "nodeRegions": [
+          "香港",
+          "日本",
+          "新加坡",
+          "台湾",
+          "美国（详见 60 节点实测摘要）"
+        ]
+      },
+      {
+        "id": "langwang",
+        "name": "浪网",
+        "aliases": [
+          "langwang",
+          "WaveNet"
+        ],
+        "slug": "langwang",
+        "url": "/brands/langwang/",
+        "dataStatus": "not-tested",
+        "protocols": [
+          "待核实（资料缺失）"
+        ],
+        "lineTypes": [
+          "IEPL 专线（截图历史标注）"
+        ],
+        "nodeRegions": [
+          "待核实（节点地区缺失）"
+        ]
+      },
+      {
+        "id": "edgenova",
+        "name": "边缘节点 EdgeNova",
+        "aliases": [
+          "EdgeNova",
+          "边缘节点"
+        ],
+        "slug": "edgenova",
+        "url": "/brands/edgenova/",
+        "dataStatus": "not-tested",
+        "protocols": [
+          "待核实"
+        ],
+        "lineTypes": [
+          "高速直连 / IPLC",
+          "多线路自动分配"
+        ],
+        "nodeRegions": [
+          "待核实（未提供逐地区清单）"
+        ]
+      }
+    ],
+    "clients": [
+      {
+        "id": "clash-verge-rev",
+        "name": "Clash Verge Rev",
+        "category": "第三方通用客户端",
+        "platforms": [
+          "Windows",
+          "macOS",
+          "Linux"
+        ],
+        "cores": [
+          "Mihomo (Clash Meta)"
+        ],
+        "url": "/clients/clash-verge-rev/"
+      },
+      {
+        "id": "mihomo",
+        "name": "Mihomo (Clash.Meta 内核)",
+        "category": "代理内核",
+        "platforms": [
+          "Windows",
+          "macOS",
+          "Linux",
+          "OpenWrt",
+          "Android"
+        ],
+        "cores": [
+          "Mihomo"
+        ],
+        "url": "/clients/mihomo/"
+      },
+      {
+        "id": "v2rayn",
+        "name": "v2rayN",
+        "category": "第三方通用客户端",
+        "platforms": [
+          "Windows",
+          "macOS",
+          "Linux"
+        ],
+        "cores": [
+          "Xray-core",
+          "sing-box",
+          "Mihomo"
+        ],
+        "url": "/clients/v2rayn/"
+      },
+      {
+        "id": "v2rayng",
+        "name": "v2rayNG",
+        "category": "第三方通用客户端",
+        "platforms": [
+          "Android"
+        ],
+        "cores": [
+          "Xray-core"
+        ],
+        "url": "/clients/v2rayng/"
+      },
+      {
+        "id": "shadowrocket",
+        "name": "Shadowrocket (小火箭)",
+        "category": "第三方通用客户端",
+        "platforms": [
+          "iOS"
+        ],
+        "cores": [
+          "自研多协议网络引擎"
+        ],
+        "url": "/clients/shadowrocket/"
+      },
+      {
+        "id": "sing-box",
+        "name": "sing-box (SFA / SFI / SFM / Desktop)",
+        "category": "代理内核",
+        "platforms": [
+          "Windows",
+          "macOS",
+          "Android",
+          "iOS",
+          "Linux",
+          "OpenWrt"
+        ],
+        "cores": [
+          "sing-box"
+        ],
+        "url": "/clients/sing-box/"
+      },
+      {
+        "id": "flclash",
+        "name": "FlClash",
+        "category": "第三方通用客户端",
+        "platforms": [
+          "Windows",
+          "macOS",
+          "Android",
+          "Linux"
+        ],
+        "cores": [
+          "Mihomo"
+        ],
+        "url": "/clients/flclash/"
+      },
+      {
+        "id": "hiddify",
+        "name": "Hiddify",
+        "category": "第三方通用客户端",
+        "platforms": [
+          "Windows",
+          "macOS",
+          "Android",
+          "iOS",
+          "Linux"
+        ],
+        "cores": [
+          "sing-box"
+        ],
+        "url": "/clients/hiddify/"
+      },
+      {
+        "id": "karing",
+        "name": "Karing",
+        "category": "第三方通用客户端",
+        "platforms": [
+          "Windows",
+          "macOS",
+          "Android",
+          "iOS",
+          "Linux"
+        ],
+        "cores": [
+          "sing-box"
+        ],
+        "url": "/clients/karing/"
+      },
+      {
+        "id": "clash-mi",
+        "name": "Clash Mi",
+        "category": "第三方通用客户端",
+        "platforms": [
+          "Windows",
+          "macOS",
+          "Android",
+          "iOS",
+          "Linux"
+        ],
+        "cores": [
+          "Mihomo"
+        ],
+        "url": "/clients/clash-mi/"
+      },
+      {
+        "id": "clash-nyanpasu",
+        "name": "Clash Nyanpasu",
+        "category": "第三方通用客户端",
+        "platforms": [
+          "Windows",
+          "macOS",
+          "Linux"
+        ],
+        "cores": [
+          "Mihomo",
+          "Clash Premium (历史)",
+          "Clash-RS"
+        ],
+        "url": "/clients/clash-nyanpasu/"
+      },
+      {
+        "id": "nekobox",
+        "name": "NekoBox for Android",
+        "category": "第三方通用客户端",
+        "platforms": [
+          "Android"
+        ],
+        "cores": [
+          "sing-box"
+        ],
+        "url": "/clients/nekobox/"
+      },
+      {
+        "id": "stash",
+        "name": "Stash",
+        "category": "第三方通用客户端",
+        "platforms": [
+          "iOS",
+          "macOS"
+        ],
+        "cores": [
+          "自研 Clash 兼容内核"
+        ],
+        "url": "/clients/stash/"
+      },
+      {
+        "id": "surge",
+        "name": "Surge (Surge 5 / Surge Mac)",
+        "category": "第三方通用客户端",
+        "platforms": [
+          "iOS",
+          "macOS"
+        ],
+        "cores": [
+          "Surge 闭源原生网络引擎"
+        ],
+        "url": "/clients/surge/"
+      },
+      {
+        "id": "quantumult-x",
+        "name": "Quantumult X (圈 X)",
+        "category": "第三方通用客户端",
+        "platforms": [
+          "iOS"
+        ],
+        "cores": [
+          "自研闭源引擎"
+        ],
+        "url": "/clients/quantumult-x/"
+      },
+      {
+        "id": "openclash",
+        "name": "OpenClash",
+        "category": "路由器管理插件",
+        "platforms": [
+          "OpenWrt"
+        ],
+        "cores": [
+          "Mihomo"
+        ],
+        "url": "/clients/openclash/"
+      },
+      {
+        "id": "passwall2",
+        "name": "PassWall2",
+        "category": "路由器管理插件",
+        "platforms": [
+          "OpenWrt"
+        ],
+        "cores": [
+          "Xray-core",
+          "sing-box",
+          "Hysteria"
+        ],
+        "url": "/clients/passwall2/"
+      },
+      {
+        "id": "clash-meta-android",
+        "name": "Clash Meta for Android (CMFA)",
+        "category": "第三方通用客户端",
+        "platforms": [
+          "Android"
+        ],
+        "cores": [
+          "Mihomo"
+        ],
+        "url": "/clients/android/"
+      },
+      {
+        "id": "mihomo-party",
+        "name": "Mihomo Party",
+        "category": "第三方通用客户端",
+        "platforms": [
+          "Windows",
+          "macOS",
+          "Linux"
+        ],
+        "cores": [
+          "Mihomo"
+        ],
+        "url": "/clients/windows/"
+      },
+      {
+        "id": "nikki",
+        "name": "Nikki (OpenWrt)",
+        "category": "路由器管理插件",
+        "platforms": [
+          "OpenWrt"
+        ],
+        "cores": [
+          "Mihomo"
+        ],
+        "url": "/clients/openwrt/"
+      },
+      {
+        "id": "homeproxy",
+        "name": "HomeProxy",
+        "category": "路由器管理插件",
+        "platforms": [
+          "OpenWrt"
+        ],
+        "cores": [
+          "sing-box"
+        ],
+        "url": "/clients/openwrt/"
+      },
+      {
+        "id": "v2raya",
+        "name": "v2rayA",
+        "category": "第三方通用客户端",
+        "platforms": [
+          "Linux",
+          "OpenWrt",
+          "Windows",
+          "macOS"
+        ],
+        "cores": [
+          "Xray-core",
+          "v2ray-core"
+        ],
+        "url": "/clients/linux/"
+      },
+      {
+        "id": "streisand",
+        "name": "Streisand / Potatso / OneClick (iOS 轻量备选)",
+        "category": "第三方通用客户端",
+        "platforms": [
+          "iOS"
+        ],
+        "cores": [
+          "Xray / 自研内核"
+        ],
+        "url": "/clients/ios/"
+      }
+    ],
+    "tests": [
+      {
+        "id": "test-gsy-20260811-mai",
+        "brandId": "guangsuyun",
+        "testDate": "2026-08-11",
+        "testTool": "MAI-TEST-BOT 32线程测试",
+        "dataStatus": "measured",
+        "evidenceImage": "/images/speedtests/光速云-节点测速实测.png"
+      },
+      {
+        "id": "test-gsy-20261019-hist",
+        "brandId": "guangsuyun",
+        "testDate": "2026-10-19",
+        "testTool": "待核实",
+        "dataStatus": "historical",
+        "evidenceImage": null
+      },
+      {
+        "id": "test-gsy-miaoko-ct-telecom",
+        "brandId": "guangsuyun",
+        "testDate": "待核实（文件时间戳 2026-08-19）",
+        "testTool": "MiaoKo normalspeed 普通测速",
+        "dataStatus": "historical",
+        "evidenceImage": "/images/guangsu-miaoko/photo_2026-08-19_12-13-01.jpg"
+      },
+      {
+        "id": "test-gsy-miaoko-gx-mobile",
+        "brandId": "guangsuyun",
+        "testDate": "待核实（文件时间戳 2026-08-19）",
+        "testTool": "MiaoKo normalspeed 普通测速",
+        "dataStatus": "historical",
+        "evidenceImage": "/images/guangsu-miaoko/photo_2026-08-19_12-13-50.jpg"
+      },
+      {
+        "id": "test-gsy-miaoko-hb-unicom",
+        "brandId": "guangsuyun",
+        "testDate": "待核实（文件时间戳 2026-08-19）",
+        "testTool": "MiaoKo normalspeed 普通测速",
+        "dataStatus": "historical",
+        "evidenceImage": "/images/guangsu-miaoko/photo_2026-08-19_12-13-58.jpg"
+      },
+      {
+        "id": "test-gsy-miaoko-zh-media",
+        "brandId": "guangsuyun",
+        "testDate": "待核实（文件时间戳 2026-08-19）",
+        "testTool": "MiaoKo test - 基础流媒体",
+        "dataStatus": "historical",
+        "evidenceImage": "/images/guangsu-miaoko/photo_2026-08-19_12-18-40.jpg"
+      },
+      {
+        "id": "test-gsy-miaoko-zh-speed",
+        "brandId": "guangsuyun",
+        "testDate": "待核实（文件时间戳 2026-08-19）",
+        "testTool": "MiaoKo speed - 订阅速度",
+        "dataStatus": "historical",
+        "evidenceImage": "/images/guangsu-miaoko/photo_2026-08-19_12-20-10.jpg"
+      },
+      {
+        "id": "test-feimao-20260811-mai",
+        "brandId": "feimao",
+        "testDate": "2026-08-11",
+        "testTool": "MAI-TEST-BOT",
+        "dataStatus": "measured",
+        "evidenceImage": "/images/speedtests/飞猫云-节点测速实测.png"
+      },
+      {
+        "id": "test-weifeng-20260811-mai",
+        "brandId": "weifeng",
+        "testDate": "2026-08-11",
+        "testTool": "MAI-TEST-BOT",
+        "dataStatus": "measured",
+        "evidenceImage": "/images/speedtests/微风-节点测速实测.png"
+      },
+      {
+        "id": "test-xingdaomeng-20260811-mai",
+        "brandId": "xingdaomeng",
+        "testDate": "2026-08-11",
+        "testTool": "MAI-TEST-BOT",
+        "dataStatus": "measured",
+        "evidenceImage": "/images/speedtests/星岛梦-节点测速实测.png"
+      },
+      {
+        "id": "test-ermao-20260811-mai",
+        "brandId": "ermao",
+        "testDate": "2026-08-11",
+        "testTool": "MAI-TEST-BOT",
+        "dataStatus": "measured",
+        "evidenceImage": "/images/speedtests/二猫云-节点测速实测.png"
+      },
+      {
+        "id": "test-wuyou-20260718-speed",
+        "brandId": "wuyou",
+        "testDate": "2026-07-18",
+        "testTool": "MiaoKo speed - 订阅速度",
+        "dataStatus": "measured",
+        "evidenceImage": "/images/speedtests/无忧链接.jpg"
+      },
+      {
+        "id": "test-wuyou-20260718-media",
+        "brandId": "wuyou",
+        "testDate": "2026-07-18",
+        "testTool": "MiaoKo ynd - 御三家流媒体",
+        "dataStatus": "measured",
+        "evidenceImage": "/images/speedtests/无忧链接2.jpg"
+      },
+      {
+        "id": "test-weitu-20260811-mai",
+        "brandId": "weitu",
+        "testDate": "2026-08-11",
+        "testTool": "MAI-TEST-BOT",
+        "dataStatus": "measured",
+        "evidenceImage": "/images/speedtests/唯兔云-节点测速实测.png"
+      },
+      {
+        "id": "test-yuzhou-20260811-miaosu",
+        "brandId": "yuzhou",
+        "testDate": "2026-08-11",
+        "testTool": "MiaoSu 32线程测速",
+        "dataStatus": "measured",
+        "evidenceImage": "/images/speedtests/宇宙云-节点测速实测.png"
+      },
+      {
+        "id": "test-u1s1-20260811-mai",
+        "brandId": "u1s1",
+        "testDate": "2026-08-11",
+        "testTool": "MAI-TEST-BOT",
+        "dataStatus": "measured",
+        "evidenceImage": "/images/speedtests/U1S1-节点测速实测.png"
+      },
+      {
+        "id": "test-lingmao-20260811-mai",
+        "brandId": "lingmao",
+        "testDate": "2026-08-11",
+        "testTool": "MAI-TEST-BOT",
+        "dataStatus": "measured",
+        "evidenceImage": "/images/speedtests/灵猫网络-节点测速实测.png"
+      },
+      {
+        "id": "test-jilian-20260811-mai",
+        "brandId": "jilian",
+        "testDate": "2026-08-11",
+        "testTool": "MAI-TEST-BOT",
+        "dataStatus": "measured",
+        "evidenceImage": "/images/speedtests/极连云-节点测速实测.png"
+      },
+      {
+        "id": "test-guangnian-20260811-mai",
+        "brandId": "guangnian",
+        "testDate": "2026-08-11",
+        "testTool": "MAI-TEST-BOT",
+        "dataStatus": "measured",
+        "evidenceImage": "/images/speedtests/光年梯-节点测速实测.png"
+      },
+      {
+        "id": "test-yifan-20260811-mai",
+        "brandId": "yifan",
+        "testDate": "2026-08-11",
+        "testTool": "MAI-TEST-BOT",
+        "dataStatus": "measured",
+        "evidenceImage": "/images/speedtests/一翻云-节点测速实测.png"
+      },
+      {
+        "id": "test-sogo-20260811-mai",
+        "brandId": "sogo",
+        "testDate": "2026-08-11",
+        "testTool": "MAI-TEST-BOT",
+        "dataStatus": "measured",
+        "evidenceImage": "/images/speedtests/SOGO云-节点测速实测.png"
+      },
+      {
+        "id": "test-kexin-20260811-mai",
+        "brandId": "kexin",
+        "testDate": "2026-08-11（批次推断，图底未完整显示）",
+        "testTool": "MAI-TEST-BOT",
+        "dataStatus": "measured",
+        "evidenceImage": "/images/speedtests/可信云-节点测速实测.png"
+      },
+      {
+        "id": "test-sujie-20260811-mai",
+        "brandId": "sujie",
+        "testDate": "2026-08-11",
+        "testTool": "MAI-TEST-BOT",
+        "dataStatus": "measured",
+        "evidenceImage": "/images/speedtests/速界-节点测速实测.png"
+      },
+      {
+        "id": "test-quanqiu-20260811-mai",
+        "brandId": "quanqiu",
+        "testDate": "2026-08-11",
+        "testTool": "MAI-TEST-BOT",
+        "dataStatus": "measured",
+        "evidenceImage": "/images/speedtests/全球云-节点测速实测.png"
+      },
+      {
+        "id": "test-lingdong-20260720-text",
+        "brandId": "lingdong",
+        "testDate": "2026-07-20 / 2026-07-21",
+        "testTool": "60 测速 / 60 解锁",
+        "dataStatus": "historical",
+        "evidenceImage": null
+      }
+    ],
+    "risks": [
+      {
+        "id": "risk-exit-scam-criteria",
+        "title": "跑路判定与单次节点超时的证据边界",
+        "category": "跑路与失联",
+        "url": "/risk/exit-scam/"
+      },
+      {
+        "id": "risk-free-airport",
+        "title": "免费机场与超低价共享节点的隐私与带宽风险",
+        "category": "免费风险",
+        "url": "/risk/free-airport-risks/"
+      },
+      {
+        "id": "risk-fake-client",
+        "title": "第三方客户端仿冒安装包与山寨 Google Play 应用风险",
+        "category": "客户端仿冒",
+        "url": "/risk/subscription-security/"
+      },
+      {
+        "id": "risk-annual-unlimited",
+        "title": "年付长周期与永久不限时套餐的资金锁定风险",
+        "category": "退款纠纷",
+        "url": "/risk/annual-and-unlimited-risks/"
+      },
+      {
+        "id": "risk-line-marketing",
+        "title": "IEPL / IPLC 专线宣传与出口 IP 归属地的真伪边界",
+        "category": "线路虚标",
+        "url": "/risk/avoid-pitfalls/"
+      },
+      {
+        "id": "risk-exclusive-client-lockin",
+        "title": "仅专属客户端品牌的迁移与生态锁定说明",
+        "category": "订阅安全",
+        "url": "/risk/subscription-security/"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "fromType": "brand",
+      "fromId": "guangsuyun",
+      "relation": "supports_protocol",
+      "toType": "protocol",
+      "toId": "VLESS"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangsuyun",
+      "relation": "supports_protocol",
+      "toType": "protocol",
+      "toId": "Shadowsocks（2026-08-11历史测速图显示）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangsuyun",
+      "relation": "uses_line_architecture",
+      "toType": "line",
+      "toId": "IEPL 专线"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangsuyun",
+      "relation": "uses_line_architecture",
+      "toType": "line",
+      "toId": "企业级内网专线"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangsuyun",
+      "relation": "uses_line_architecture",
+      "toType": "line",
+      "toId": "IPLC（极速版/定制版资料标注）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangsuyun",
+      "relation": "uses_line_architecture",
+      "toType": "line",
+      "toId": "隧道中转结合"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangsuyun",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "香港×20"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangsuyun",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "台湾×5"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangsuyun",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "日本×10"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangsuyun",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "新加坡×10"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangsuyun",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "美国×10"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangsuyun",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "马来西亚×2"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangsuyun",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "英国"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangsuyun",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "法国"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangsuyun",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "德国"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangsuyun",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "土耳其"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangsuyun",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "泰国"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangsuyun",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "巴西"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangsuyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "clash-verge-rev"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangsuyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "mihomo"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangsuyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "v2rayn"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangsuyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "v2rayng"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangsuyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "shadowrocket"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangsuyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "sing-box"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangsuyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "flclash"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangsuyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "hiddify"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangsuyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "karing"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangsuyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "clash-mi"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangsuyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "clash-nyanpasu"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangsuyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "nekobox"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangsuyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "stash"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangsuyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "surge"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangsuyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "quantumult-x"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangsuyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "openclash"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangsuyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "passwall2"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangsuyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "clash-meta-android"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangsuyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "mihomo-party"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangsuyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "nikki"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangsuyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "homeproxy"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangsuyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "v2raya"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangsuyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "streisand"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangsuyun",
+      "relation": "service_partial",
+      "toType": "service",
+      "toId": "ChatGPT"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangsuyun",
+      "relation": "service_partial",
+      "toType": "service",
+      "toId": "Gemini"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangsuyun",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Claude"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangsuyun",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Netflix"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangsuyun",
+      "relation": "service_partial",
+      "toType": "service",
+      "toId": "Disney+"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangsuyun",
+      "relation": "service_partial",
+      "toType": "service",
+      "toId": "YouTube"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangsuyun",
+      "relation": "service_partial",
+      "toType": "service",
+      "toId": "TikTok"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangsuyun",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "HBO Max"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangsuyun",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Spotify"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "muguang",
+      "relation": "supports_protocol",
+      "toType": "protocol",
+      "toId": "待核实（原文未明确协议名称，总表曾注无明确独有卖点）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "muguang",
+      "relation": "uses_line_architecture",
+      "toType": "line",
+      "toId": "BGP 智能调度"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "muguang",
+      "relation": "uses_line_architecture",
+      "toType": "line",
+      "toId": "专线级出口（品牌资料）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "muguang",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "香港"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "muguang",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "台湾"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "muguang",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "新加坡"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "muguang",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "日本"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "muguang",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "美国"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "muguang",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "ChatGPT"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "muguang",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Claude"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "muguang",
+      "relation": "service_partial",
+      "toType": "service",
+      "toId": "Gemini"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "muguang",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Netflix"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "muguang",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Disney+"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "muguang",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "YouTube"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "muguang",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "HBO Max"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "muguang",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "TikTok"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "muguang",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Spotify"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "feimao",
+      "relation": "supports_protocol",
+      "toType": "protocol",
+      "toId": "Shadowsocks（2026-08-11实测图显示）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "feimao",
+      "relation": "uses_line_architecture",
+      "toType": "line",
+      "toId": "未主打顶级专线，定位轻快连接与常规节点覆盖（资料说明）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "feimao",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "香港"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "feimao",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "台湾"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "feimao",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "新加坡"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "feimao",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "日本"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "feimao",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "美国（亚太与欧美常见地区）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "feimao",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "ChatGPT"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "feimao",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Claude"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "feimao",
+      "relation": "service_partial",
+      "toType": "service",
+      "toId": "Gemini"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "feimao",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Netflix"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "feimao",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Disney+"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "feimao",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "YouTube"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "feimao",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "HBO Max"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "feimao",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "TikTok"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "feimao",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Spotify"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "weifeng",
+      "relation": "supports_protocol",
+      "toType": "protocol",
+      "toId": "VLESS（品牌资料）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "weifeng",
+      "relation": "supports_protocol",
+      "toType": "protocol",
+      "toId": "Shadowsocks（2026-08-11测速截图显示）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "weifeng",
+      "relation": "uses_line_architecture",
+      "toType": "line",
+      "toId": "IEPL 专线"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "weifeng",
+      "relation": "uses_line_architecture",
+      "toType": "line",
+      "toId": "多地原生 IP 节点（资料宣称）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "weifeng",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "香港"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "weifeng",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "台湾"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "weifeng",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "新加坡"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "weifeng",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "日本"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "weifeng",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "美国"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "weifeng",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "ChatGPT"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "weifeng",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Claude"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "weifeng",
+      "relation": "service_partial",
+      "toType": "service",
+      "toId": "Gemini"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "weifeng",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Netflix"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "weifeng",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Disney+"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "weifeng",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "YouTube"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "weifeng",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "HBO Max"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "weifeng",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "TikTok"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "weifeng",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Spotify"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "dalaoyun",
+      "relation": "supports_protocol",
+      "toType": "protocol",
+      "toId": "VLESS"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "dalaoyun",
+      "relation": "uses_line_architecture",
+      "toType": "line",
+      "toId": "IEPL 专线（品牌资料）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "dalaoyun",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "待核实（原始资料未展开地区节点表）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "dalaoyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "clash-verge-rev"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "dalaoyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "mihomo"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "dalaoyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "v2rayn"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "dalaoyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "v2rayng"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "dalaoyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "shadowrocket"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "dalaoyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "sing-box"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "dalaoyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "flclash"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "dalaoyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "hiddify"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "dalaoyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "karing"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "dalaoyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "clash-mi"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "dalaoyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "clash-nyanpasu"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "dalaoyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "nekobox"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "dalaoyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "stash"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "dalaoyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "surge"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "dalaoyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "quantumult-x"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "dalaoyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "openclash"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "dalaoyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "passwall2"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "dalaoyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "clash-meta-android"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "dalaoyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "mihomo-party"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "dalaoyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "nikki"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "dalaoyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "homeproxy"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "dalaoyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "v2raya"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "dalaoyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "streisand"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "xingdaomeng",
+      "relation": "supports_protocol",
+      "toType": "protocol",
+      "toId": "Trojan（介绍段）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "xingdaomeng",
+      "relation": "supports_protocol",
+      "toType": "protocol",
+      "toId": "Shadowsocks（2026-08-11测速图显示）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "xingdaomeng",
+      "relation": "uses_line_architecture",
+      "toType": "line",
+      "toId": "IEPL 专线（1 倍流量）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "xingdaomeng",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "香港"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "xingdaomeng",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "台湾"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "xingdaomeng",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "日本"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "xingdaomeng",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "美国"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "xingdaomeng",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "新加坡"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "xingdaomeng",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "韩国"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "xingdaomeng",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "东南亚等"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "xingdaomeng",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "ChatGPT"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "xingdaomeng",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Claude"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "xingdaomeng",
+      "relation": "service_partial",
+      "toType": "service",
+      "toId": "Gemini"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "xingdaomeng",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Netflix"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "xingdaomeng",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Disney+"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "xingdaomeng",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "YouTube"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "xingdaomeng",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "HBO Max"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "xingdaomeng",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "TikTok"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "xingdaomeng",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Spotify"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yinxingren",
+      "relation": "supports_protocol",
+      "toType": "protocol",
+      "toId": "未标注（官方闭源专属客户端承载）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yinxingren",
+      "relation": "uses_line_architecture",
+      "toType": "line",
+      "toId": "企业级 IPLC 专线直连（品牌资料宣称）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yinxingren",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "香港"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yinxingren",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "日本"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yinxingren",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "美国"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yinxingren",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "新加坡"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yinxingren",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "台湾"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yinxingren",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "ChatGPT"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yinxingren",
+      "relation": "service_partial",
+      "toType": "service",
+      "toId": "Claude"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yinxingren",
+      "relation": "service_partial",
+      "toType": "service",
+      "toId": "Gemini"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yinxingren",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Netflix"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yinxingren",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Disney+"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yinxingren",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "YouTube"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yinxingren",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "HBO Max"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yinxingren",
+      "relation": "service_partial",
+      "toType": "service",
+      "toId": "TikTok"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yinxingren",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Spotify"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "ermao",
+      "relation": "supports_protocol",
+      "toType": "protocol",
+      "toId": "VLESS（介绍段）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "ermao",
+      "relation": "supports_protocol",
+      "toType": "protocol",
+      "toId": "Shadowsocks（2026-08-11测速图显示）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "ermao",
+      "relation": "uses_line_architecture",
+      "toType": "line",
+      "toId": "全线 IEPL 专线"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "ermao",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "香港"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "ermao",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "台湾"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "ermao",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "日本"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "ermao",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "美国"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "ermao",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "新加坡（介绍文案曾称缺少新加坡，但 10-19 测速表有 SG 数据）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "ermao",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "ChatGPT"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "ermao",
+      "relation": "service_partial",
+      "toType": "service",
+      "toId": "Claude"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "ermao",
+      "relation": "service_partial",
+      "toType": "service",
+      "toId": "Gemini"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "ermao",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Netflix"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "ermao",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Disney+"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "ermao",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "YouTube"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "ermao",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "HBO Max"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "ermao",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "TikTok"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "ermao",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Spotify"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "wuyou",
+      "relation": "supports_protocol",
+      "toType": "protocol",
+      "toId": "VLESS（2026-07-18 MiaoKo 50节点实测截图）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "wuyou",
+      "relation": "uses_line_architecture",
+      "toType": "line",
+      "toId": "全线无倍率（1倍）、跨区直连定位"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "wuyou",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "香港×15"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "wuyou",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "新加坡×10"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "wuyou",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "日本×10"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "wuyou",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "台湾×5"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "wuyou",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "美国×10（由 2026-07-18 50节点截图统计）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "wuyou",
+      "relation": "service_measured-supported",
+      "toType": "service",
+      "toId": "Netflix"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "wuyou",
+      "relation": "service_measured-supported",
+      "toType": "service",
+      "toId": "Disney+"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "wuyou",
+      "relation": "service_partial",
+      "toType": "service",
+      "toId": "YouTube"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "wuyou",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "ChatGPT"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "wuyou",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Claude"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "wuyou",
+      "relation": "service_partial",
+      "toType": "service",
+      "toId": "Gemini"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "wuyou",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "HBO Max"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "wuyou",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "TikTok"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "wuyou",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Spotify"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "weitu",
+      "relation": "supports_protocol",
+      "toType": "protocol",
+      "toId": "Trojan（介绍段）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "weitu",
+      "relation": "supports_protocol",
+      "toType": "protocol",
+      "toId": "Shadowsocks（2026-08-11测速图显示）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "weitu",
+      "relation": "uses_line_architecture",
+      "toType": "line",
+      "toId": "IPLC 专线（1 倍流量）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "weitu",
+      "relation": "uses_line_architecture",
+      "toType": "line",
+      "toId": "三网优化 + 智能负载均衡（总表卖点）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "weitu",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "香港"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "weitu",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "台湾"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "weitu",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "新加坡"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "weitu",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "日本"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "weitu",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "美国（总表称 60+ 节点）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "weitu",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "ChatGPT"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "weitu",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Claude"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "weitu",
+      "relation": "service_partial",
+      "toType": "service",
+      "toId": "Gemini"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "weitu",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Netflix"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "weitu",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Disney+"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "weitu",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "YouTube"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "weitu",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "HBO Max"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "weitu",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "TikTok"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "weitu",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Spotify"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "firefly",
+      "relation": "supports_protocol",
+      "toType": "protocol",
+      "toId": "VLESS"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "firefly",
+      "relation": "uses_line_architecture",
+      "toType": "line",
+      "toId": "IPLC 专线（品牌资料）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "firefly",
+      "relation": "uses_line_architecture",
+      "toType": "line",
+      "toId": "原生 IP 节点"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "firefly",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "香港"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "firefly",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "台湾"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "firefly",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "新加坡"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "firefly",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "日本"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "firefly",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "美国"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "firefly",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "ChatGPT"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "firefly",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Claude"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "firefly",
+      "relation": "service_partial",
+      "toType": "service",
+      "toId": "Gemini"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "firefly",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Netflix"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "firefly",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Disney+"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "firefly",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "YouTube"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "firefly",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "HBO Max"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "firefly",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "TikTok"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "firefly",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Spotify"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yuzhou",
+      "relation": "supports_protocol",
+      "toType": "protocol",
+      "toId": "VLESS（2026-08-11 测速截图 & 较早期资料）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yuzhou",
+      "relation": "uses_line_architecture",
+      "toType": "line",
+      "toId": "三网优化 / 智能负载均衡（历史资料）；总表亦列 IEPL+VLESS+自研客户端"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yuzhou",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "待补充详细地区（总表提及 60+ 节点）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "u1s1",
+      "relation": "supports_protocol",
+      "toType": "protocol",
+      "toId": "Shadowsocks（2026-08-11测速图显示）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "u1s1",
+      "relation": "uses_line_architecture",
+      "toType": "line",
+      "toId": "IPLC 专线（品牌资料）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "u1s1",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "香港"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "u1s1",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "台湾"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "u1s1",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "新加坡"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "u1s1",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "日本"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "u1s1",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "美国"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "u1s1",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "ChatGPT"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "u1s1",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Claude"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "u1s1",
+      "relation": "service_partial",
+      "toType": "service",
+      "toId": "Gemini"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "u1s1",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Netflix"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "u1s1",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Disney+"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "u1s1",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "YouTube"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "u1s1",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "HBO Max"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "u1s1",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "TikTok"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "u1s1",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Spotify"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "lingmao",
+      "relation": "supports_protocol",
+      "toType": "protocol",
+      "toId": "Shadowsocks（2026-08-11测速图显示；卡片标协议未注明）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "lingmao",
+      "relation": "uses_line_architecture",
+      "toType": "line",
+      "toId": "中转优化线路（介绍段明确）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "lingmao",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "香港"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "lingmao",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "台湾"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "lingmao",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "新加坡"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "lingmao",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "日本"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "lingmao",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "美国"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "lingmao",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "ChatGPT"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "lingmao",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Claude"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "lingmao",
+      "relation": "service_partial",
+      "toType": "service",
+      "toId": "Gemini"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "lingmao",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Netflix"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "lingmao",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Disney+"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "lingmao",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "YouTube"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "lingmao",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "HBO Max"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "lingmao",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "TikTok"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "lingmao",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Spotify"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "jilian",
+      "relation": "supports_protocol",
+      "toType": "protocol",
+      "toId": "Shadowsocks（2026-08-11 测速图显示；文本未注具体协议）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "jilian",
+      "relation": "uses_line_architecture",
+      "toType": "line",
+      "toId": "IEPL 专线（品牌资料）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "jilian",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "待核实完整地区列表（详见测速图内节点）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "jilian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "clash-verge-rev"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "jilian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "mihomo"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "jilian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "v2rayn"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "jilian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "v2rayng"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "jilian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "shadowrocket"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "jilian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "sing-box"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "jilian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "flclash"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "jilian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "hiddify"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "jilian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "karing"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "jilian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "clash-mi"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "jilian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "clash-nyanpasu"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "jilian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "nekobox"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "jilian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "stash"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "jilian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "surge"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "jilian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "quantumult-x"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "jilian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "openclash"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "jilian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "passwall2"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "jilian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "clash-meta-android"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "jilian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "mihomo-party"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "jilian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "nikki"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "jilian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "homeproxy"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "jilian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "v2raya"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "jilian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "streisand"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "jilian",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "ChatGPT"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangnian",
+      "relation": "supports_protocol",
+      "toType": "protocol",
+      "toId": "VLESS（品牌资料）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangnian",
+      "relation": "supports_protocol",
+      "toType": "protocol",
+      "toId": "Shadowsocks（2026-08-11 测速图显示）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangnian",
+      "relation": "uses_line_architecture",
+      "toType": "line",
+      "toId": "IEPL 专线（品牌资料）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangnian",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "待核实完整地区清单（详见 08-11 测速截图）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangnian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "clash-verge-rev"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangnian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "mihomo"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangnian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "v2rayn"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangnian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "v2rayng"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangnian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "shadowrocket"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangnian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "sing-box"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangnian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "flclash"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangnian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "hiddify"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangnian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "karing"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangnian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "clash-mi"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangnian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "clash-nyanpasu"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangnian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "nekobox"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangnian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "stash"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangnian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "surge"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangnian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "quantumult-x"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangnian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "openclash"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangnian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "passwall2"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangnian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "clash-meta-android"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangnian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "mihomo-party"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangnian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "nikki"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangnian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "homeproxy"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangnian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "v2raya"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangnian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "streisand"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangnian",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "ChatGPT"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangnian",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Netflix"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yifan",
+      "relation": "supports_protocol",
+      "toType": "protocol",
+      "toId": "Hysteria 2"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yifan",
+      "relation": "supports_protocol",
+      "toType": "protocol",
+      "toId": "VLESS-Reality"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yifan",
+      "relation": "supports_protocol",
+      "toType": "protocol",
+      "toId": "Shadowsocks"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yifan",
+      "relation": "uses_line_architecture",
+      "toType": "line",
+      "toId": "全节点 IEPL 物理专线 + 原生住宅 IP（品牌资料）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yifan",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "香港"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yifan",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "台湾"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yifan",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "新加坡"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yifan",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "日本"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yifan",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "美国"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yifan",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "clash-verge-rev"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yifan",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "mihomo"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yifan",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "v2rayn"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yifan",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "v2rayng"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yifan",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "shadowrocket"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yifan",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "sing-box"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yifan",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "flclash"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yifan",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "hiddify"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yifan",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "karing"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yifan",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "clash-mi"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yifan",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "clash-nyanpasu"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yifan",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "nekobox"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yifan",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "stash"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yifan",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "surge"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yifan",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "quantumult-x"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yifan",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "openclash"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yifan",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "passwall2"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yifan",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "clash-meta-android"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yifan",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "mihomo-party"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yifan",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "nikki"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yifan",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "homeproxy"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yifan",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "v2raya"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yifan",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "streisand"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yifan",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "ChatGPT"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yifan",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Claude"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yifan",
+      "relation": "service_partial",
+      "toType": "service",
+      "toId": "Gemini"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yifan",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Netflix"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yifan",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Disney+"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yifan",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "YouTube"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yifan",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "HBO Max"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yifan",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "TikTok"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yifan",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Spotify"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "sogo",
+      "relation": "supports_protocol",
+      "toType": "protocol",
+      "toId": "VLESS（品牌资料）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "sogo",
+      "relation": "supports_protocol",
+      "toType": "protocol",
+      "toId": "Shadowsocks（2026-08-11 测速图显示）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "sogo",
+      "relation": "uses_line_architecture",
+      "toType": "line",
+      "toId": "全线 IEPL 专线 + 三网 BGP 优化"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "sogo",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "香港"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "sogo",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "台湾"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "sogo",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "日本"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "sogo",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "新加坡"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "sogo",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "美国"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "sogo",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "韩国等 15 个国家和地区"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "sogo",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "ChatGPT"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "sogo",
+      "relation": "service_partial",
+      "toType": "service",
+      "toId": "Claude"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "sogo",
+      "relation": "service_partial",
+      "toType": "service",
+      "toId": "Gemini"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "sogo",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Netflix"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "sogo",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Disney+"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "sogo",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "YouTube"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "sogo",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "TikTok"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "sogo",
+      "relation": "service_partial",
+      "toType": "service",
+      "toId": "HBO Max"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "sogo",
+      "relation": "service_partial",
+      "toType": "service",
+      "toId": "Spotify"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "kexin",
+      "relation": "supports_protocol",
+      "toType": "protocol",
+      "toId": "VLESS（品牌资料）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "kexin",
+      "relation": "supports_protocol",
+      "toType": "protocol",
+      "toId": "Shadowsocks（08-11 测速图显示）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "kexin",
+      "relation": "uses_line_architecture",
+      "toType": "line",
+      "toId": "IEPL 专线（品牌资料）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "kexin",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "待核实完整地区列表（详见测速图）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "kexin",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "clash-verge-rev"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "kexin",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "mihomo"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "kexin",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "v2rayn"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "kexin",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "v2rayng"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "kexin",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "shadowrocket"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "kexin",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "sing-box"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "kexin",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "flclash"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "kexin",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "hiddify"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "kexin",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "karing"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "kexin",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "clash-mi"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "kexin",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "clash-nyanpasu"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "kexin",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "nekobox"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "kexin",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "stash"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "kexin",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "surge"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "kexin",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "quantumult-x"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "kexin",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "openclash"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "kexin",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "passwall2"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "kexin",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "clash-meta-android"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "kexin",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "mihomo-party"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "kexin",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "nikki"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "kexin",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "homeproxy"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "kexin",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "v2raya"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "kexin",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "streisand"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "sujie",
+      "relation": "supports_protocol",
+      "toType": "protocol",
+      "toId": "VLESS（品牌资料）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "sujie",
+      "relation": "supports_protocol",
+      "toType": "protocol",
+      "toId": "Shadowsocks（2026-08-11 测速图显示）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "sujie",
+      "relation": "uses_line_architecture",
+      "toType": "line",
+      "toId": "IEPL 专线（品牌资料）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "sujie",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "待核实完整地区列表（详见测速图）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "sujie",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "clash-verge-rev"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "sujie",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "mihomo"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "sujie",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "v2rayn"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "sujie",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "v2rayng"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "sujie",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "shadowrocket"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "sujie",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "sing-box"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "sujie",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "flclash"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "sujie",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "hiddify"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "sujie",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "karing"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "sujie",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "clash-mi"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "sujie",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "clash-nyanpasu"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "sujie",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "nekobox"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "sujie",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "stash"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "sujie",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "surge"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "sujie",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "quantumult-x"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "sujie",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "openclash"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "sujie",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "passwall2"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "sujie",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "clash-meta-android"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "sujie",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "mihomo-party"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "sujie",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "nikki"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "sujie",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "homeproxy"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "sujie",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "v2raya"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "sujie",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "streisand"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "sujie",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "ChatGPT"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "sujie",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Claude"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "sujie",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Gemini"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shanyue",
+      "relation": "supports_protocol",
+      "toType": "protocol",
+      "toId": "未标注（专属客户端闭源承载）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shanyue",
+      "relation": "uses_line_architecture",
+      "toType": "line",
+      "toId": "纯 IPLC 专线 + 骨干网接入（品牌资料）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shanyue",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "香港"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shanyue",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "台湾"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shanyue",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "新加坡"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shanyue",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "日本"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shanyue",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "美国"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shanyue",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "ChatGPT"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shanyue",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Claude"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shanyue",
+      "relation": "service_partial",
+      "toType": "service",
+      "toId": "Gemini"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shanyue",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Netflix"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shanyue",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Disney+"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shanyue",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "YouTube"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shanyue",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "HBO Max"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shanyue",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "TikTok"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shanyue",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Spotify"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "quanqiu",
+      "relation": "supports_protocol",
+      "toType": "protocol",
+      "toId": "Trojan"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "quanqiu",
+      "relation": "supports_protocol",
+      "toType": "protocol",
+      "toId": "Shadowsocks"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "quanqiu",
+      "relation": "uses_line_architecture",
+      "toType": "line",
+      "toId": "IPLC / IEPL 专线中转"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "quanqiu",
+      "relation": "uses_line_architecture",
+      "toType": "line",
+      "toId": "BGP 智能优化"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "quanqiu",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "香港"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "quanqiu",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "台湾"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "quanqiu",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "新加坡"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "quanqiu",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "日本"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "quanqiu",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "美国等全球 60+ 节点"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "quanqiu",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "ChatGPT"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "quanqiu",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Claude"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "quanqiu",
+      "relation": "service_partial",
+      "toType": "service",
+      "toId": "Gemini"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "quanqiu",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Netflix"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "quanqiu",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Disney+"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "quanqiu",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "YouTube"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "quanqiu",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "HBO Max"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "quanqiu",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "TikTok"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "quanqiu",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Spotify"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shandianshu",
+      "relation": "supports_protocol",
+      "toType": "protocol",
+      "toId": "VLESS"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shandianshu",
+      "relation": "uses_line_architecture",
+      "toType": "line",
+      "toId": "IEPL 专线（品牌资料）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shandianshu",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "待核实（原文未展开节点地区清单）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shandianshu",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "clash-verge-rev"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shandianshu",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "mihomo"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shandianshu",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "v2rayn"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shandianshu",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "v2rayng"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shandianshu",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "shadowrocket"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shandianshu",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "sing-box"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shandianshu",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "flclash"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shandianshu",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "hiddify"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shandianshu",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "karing"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shandianshu",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "clash-mi"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shandianshu",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "clash-nyanpasu"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shandianshu",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "nekobox"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shandianshu",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "stash"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shandianshu",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "surge"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shandianshu",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "quantumult-x"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shandianshu",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "openclash"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shandianshu",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "passwall2"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shandianshu",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "clash-meta-android"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shandianshu",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "mihomo-party"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shandianshu",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "nikki"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shandianshu",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "homeproxy"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shandianshu",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "v2raya"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shandianshu",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "streisand"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yunjiexian",
+      "relation": "supports_protocol",
+      "toType": "protocol",
+      "toId": "VLESS"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yunjiexian",
+      "relation": "uses_line_architecture",
+      "toType": "line",
+      "toId": "IEPL 专线（品牌资料）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yunjiexian",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "待核实"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yunjiexian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "clash-verge-rev"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yunjiexian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "mihomo"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yunjiexian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "v2rayn"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yunjiexian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "v2rayng"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yunjiexian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "shadowrocket"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yunjiexian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "sing-box"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yunjiexian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "flclash"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yunjiexian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "hiddify"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yunjiexian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "karing"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yunjiexian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "clash-mi"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yunjiexian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "clash-nyanpasu"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yunjiexian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "nekobox"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yunjiexian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "stash"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yunjiexian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "surge"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yunjiexian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "quantumult-x"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yunjiexian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "openclash"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yunjiexian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "passwall2"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yunjiexian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "clash-meta-android"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yunjiexian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "mihomo-party"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yunjiexian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "nikki"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yunjiexian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "homeproxy"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yunjiexian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "v2raya"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yunjiexian",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "streisand"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "liulianyun",
+      "relation": "supports_protocol",
+      "toType": "protocol",
+      "toId": "待核实（品牌资料未统一提供协议类型）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "liulianyun",
+      "relation": "uses_line_architecture",
+      "toType": "line",
+      "toId": "IEPL 专线（品牌资料）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "liulianyun",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "待核实"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "liulianyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "clash-verge-rev"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "liulianyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "mihomo"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "liulianyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "v2rayn"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "liulianyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "v2rayng"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "liulianyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "shadowrocket"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "liulianyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "sing-box"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "liulianyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "flclash"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "liulianyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "hiddify"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "liulianyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "karing"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "liulianyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "clash-mi"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "liulianyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "clash-nyanpasu"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "liulianyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "nekobox"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "liulianyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "stash"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "liulianyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "surge"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "liulianyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "quantumult-x"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "liulianyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "openclash"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "liulianyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "passwall2"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "liulianyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "clash-meta-android"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "liulianyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "mihomo-party"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "liulianyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "nikki"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "liulianyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "homeproxy"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "liulianyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "v2raya"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "liulianyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "streisand"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shenxing",
+      "relation": "supports_protocol",
+      "toType": "protocol",
+      "toId": "VLESS"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shenxing",
+      "relation": "uses_line_architecture",
+      "toType": "line",
+      "toId": "IEPL 专线（品牌资料）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shenxing",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "待核实"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shenxing",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "clash-verge-rev"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shenxing",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "mihomo"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shenxing",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "v2rayn"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shenxing",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "v2rayng"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shenxing",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "shadowrocket"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shenxing",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "sing-box"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shenxing",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "flclash"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shenxing",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "hiddify"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shenxing",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "karing"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shenxing",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "clash-mi"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shenxing",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "clash-nyanpasu"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shenxing",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "nekobox"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shenxing",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "stash"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shenxing",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "surge"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shenxing",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "quantumult-x"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shenxing",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "openclash"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shenxing",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "passwall2"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shenxing",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "clash-meta-android"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shenxing",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "mihomo-party"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shenxing",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "nikki"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shenxing",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "homeproxy"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shenxing",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "v2raya"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "shenxing",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "streisand"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "huanqiuti",
+      "relation": "supports_protocol",
+      "toType": "protocol",
+      "toId": "VLESS"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "huanqiuti",
+      "relation": "uses_line_architecture",
+      "toType": "line",
+      "toId": "IEPL 专线（品牌资料）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "huanqiuti",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "待核实"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "huanqiuti",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "clash-verge-rev"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "huanqiuti",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "mihomo"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "huanqiuti",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "v2rayn"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "huanqiuti",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "v2rayng"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "huanqiuti",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "shadowrocket"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "huanqiuti",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "sing-box"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "huanqiuti",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "flclash"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "huanqiuti",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "hiddify"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "huanqiuti",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "karing"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "huanqiuti",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "clash-mi"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "huanqiuti",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "clash-nyanpasu"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "huanqiuti",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "nekobox"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "huanqiuti",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "stash"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "huanqiuti",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "surge"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "huanqiuti",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "quantumult-x"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "huanqiuti",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "openclash"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "huanqiuti",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "passwall2"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "huanqiuti",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "clash-meta-android"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "huanqiuti",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "mihomo-party"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "huanqiuti",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "nikki"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "huanqiuti",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "homeproxy"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "huanqiuti",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "v2raya"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "huanqiuti",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "streisand"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "tiziyun",
+      "relation": "supports_protocol",
+      "toType": "protocol",
+      "toId": "VLESS"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "tiziyun",
+      "relation": "uses_line_architecture",
+      "toType": "line",
+      "toId": "IEPL 专线（品牌资料）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "tiziyun",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "香港"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "tiziyun",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "日本"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "tiziyun",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "新加坡"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "tiziyun",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "美国"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "tiziyun",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "台湾（标称 60+ 节点）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "tiziyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "clash-verge-rev"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "tiziyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "mihomo"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "tiziyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "v2rayn"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "tiziyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "v2rayng"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "tiziyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "shadowrocket"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "tiziyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "sing-box"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "tiziyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "flclash"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "tiziyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "hiddify"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "tiziyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "karing"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "tiziyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "clash-mi"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "tiziyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "clash-nyanpasu"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "tiziyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "nekobox"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "tiziyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "stash"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "tiziyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "surge"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "tiziyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "quantumult-x"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "tiziyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "openclash"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "tiziyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "passwall2"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "tiziyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "clash-meta-android"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "tiziyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "mihomo-party"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "tiziyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "nikki"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "tiziyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "homeproxy"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "tiziyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "v2raya"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "tiziyun",
+      "relation": "compatible_with_client",
+      "toType": "client",
+      "toId": "streisand"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "tiziyun",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "ChatGPT"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "tiziyun",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Claude"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "tiziyun",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Netflix"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "tiziyun",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "Disney+"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "tiziyun",
+      "relation": "service_vendor-supported",
+      "toType": "service",
+      "toId": "TikTok"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "lingdong",
+      "relation": "supports_protocol",
+      "toType": "protocol",
+      "toId": "VLESS（实测标注）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "lingdong",
+      "relation": "supports_protocol",
+      "toType": "protocol",
+      "toId": "Trojan（站点页面文案混提 VLESS/Trojan）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "lingdong",
+      "relation": "uses_line_architecture",
+      "toType": "line",
+      "toId": "IEPL / VLESS 专线（截图标注 IEPL）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "lingdong",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "香港"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "lingdong",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "日本"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "lingdong",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "新加坡"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "lingdong",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "台湾"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "lingdong",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "美国（详见 60 节点实测摘要）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "lingdong",
+      "relation": "service_measured-supported",
+      "toType": "service",
+      "toId": "ChatGPT"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "lingdong",
+      "relation": "service_partial",
+      "toType": "service",
+      "toId": "YouTube"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "lingdong",
+      "relation": "service_partial",
+      "toType": "service",
+      "toId": "Netflix"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "lingdong",
+      "relation": "service_partial",
+      "toType": "service",
+      "toId": "Disney+"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "langwang",
+      "relation": "supports_protocol",
+      "toType": "protocol",
+      "toId": "待核实（资料缺失）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "langwang",
+      "relation": "uses_line_architecture",
+      "toType": "line",
+      "toId": "IEPL 专线（截图历史标注）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "langwang",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "待核实（节点地区缺失）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "edgenova",
+      "relation": "supports_protocol",
+      "toType": "protocol",
+      "toId": "待核实"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "edgenova",
+      "relation": "uses_line_architecture",
+      "toType": "line",
+      "toId": "高速直连 / IPLC"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "edgenova",
+      "relation": "uses_line_architecture",
+      "toType": "line",
+      "toId": "多线路自动分配"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "edgenova",
+      "relation": "covers_region",
+      "toType": "region",
+      "toId": "待核实（未提供逐地区清单）"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangsuyun",
+      "relation": "has_test_evidence",
+      "toType": "test",
+      "toId": "test-gsy-20260811-mai"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangsuyun",
+      "relation": "has_test_evidence",
+      "toType": "test",
+      "toId": "test-gsy-20261019-hist"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangsuyun",
+      "relation": "has_test_evidence",
+      "toType": "test",
+      "toId": "test-gsy-miaoko-ct-telecom"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangsuyun",
+      "relation": "has_test_evidence",
+      "toType": "test",
+      "toId": "test-gsy-miaoko-gx-mobile"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangsuyun",
+      "relation": "has_test_evidence",
+      "toType": "test",
+      "toId": "test-gsy-miaoko-hb-unicom"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangsuyun",
+      "relation": "has_test_evidence",
+      "toType": "test",
+      "toId": "test-gsy-miaoko-zh-media"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangsuyun",
+      "relation": "has_test_evidence",
+      "toType": "test",
+      "toId": "test-gsy-miaoko-zh-speed"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "feimao",
+      "relation": "has_test_evidence",
+      "toType": "test",
+      "toId": "test-feimao-20260811-mai"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "weifeng",
+      "relation": "has_test_evidence",
+      "toType": "test",
+      "toId": "test-weifeng-20260811-mai"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "xingdaomeng",
+      "relation": "has_test_evidence",
+      "toType": "test",
+      "toId": "test-xingdaomeng-20260811-mai"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "ermao",
+      "relation": "has_test_evidence",
+      "toType": "test",
+      "toId": "test-ermao-20260811-mai"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "wuyou",
+      "relation": "has_test_evidence",
+      "toType": "test",
+      "toId": "test-wuyou-20260718-speed"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "wuyou",
+      "relation": "has_test_evidence",
+      "toType": "test",
+      "toId": "test-wuyou-20260718-media"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "weitu",
+      "relation": "has_test_evidence",
+      "toType": "test",
+      "toId": "test-weitu-20260811-mai"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yuzhou",
+      "relation": "has_test_evidence",
+      "toType": "test",
+      "toId": "test-yuzhou-20260811-miaosu"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "u1s1",
+      "relation": "has_test_evidence",
+      "toType": "test",
+      "toId": "test-u1s1-20260811-mai"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "lingmao",
+      "relation": "has_test_evidence",
+      "toType": "test",
+      "toId": "test-lingmao-20260811-mai"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "jilian",
+      "relation": "has_test_evidence",
+      "toType": "test",
+      "toId": "test-jilian-20260811-mai"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "guangnian",
+      "relation": "has_test_evidence",
+      "toType": "test",
+      "toId": "test-guangnian-20260811-mai"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "yifan",
+      "relation": "has_test_evidence",
+      "toType": "test",
+      "toId": "test-yifan-20260811-mai"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "sogo",
+      "relation": "has_test_evidence",
+      "toType": "test",
+      "toId": "test-sogo-20260811-mai"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "kexin",
+      "relation": "has_test_evidence",
+      "toType": "test",
+      "toId": "test-kexin-20260811-mai"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "sujie",
+      "relation": "has_test_evidence",
+      "toType": "test",
+      "toId": "test-sujie-20260811-mai"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "quanqiu",
+      "relation": "has_test_evidence",
+      "toType": "test",
+      "toId": "test-quanqiu-20260811-mai"
+    },
+    {
+      "fromType": "brand",
+      "fromId": "lingdong",
+      "relation": "has_test_evidence",
+      "toType": "test",
+      "toId": "test-lingdong-20260720-text"
+    },
+    {
+      "fromType": "risk",
+      "fromId": "risk-exit-scam-criteria",
+      "relation": "documented_at",
+      "toType": "risk",
+      "toId": "/risk/exit-scam/"
+    },
+    {
+      "fromType": "risk",
+      "fromId": "risk-free-airport",
+      "relation": "documented_at",
+      "toType": "risk",
+      "toId": "/risk/free-airport-risks/"
+    },
+    {
+      "fromType": "risk",
+      "fromId": "risk-fake-client",
+      "relation": "documented_at",
+      "toType": "risk",
+      "toId": "/risk/subscription-security/"
+    },
+    {
+      "fromType": "risk",
+      "fromId": "risk-annual-unlimited",
+      "relation": "documented_at",
+      "toType": "risk",
+      "toId": "/risk/annual-and-unlimited-risks/"
+    },
+    {
+      "fromType": "risk",
+      "fromId": "risk-line-marketing",
+      "relation": "documented_at",
+      "toType": "risk",
+      "toId": "/risk/avoid-pitfalls/"
+    },
+    {
+      "fromType": "risk",
+      "fromId": "risk-exclusive-client-lockin",
+      "relation": "documented_at",
+      "toType": "risk",
+      "toId": "/risk/subscription-security/"
+    }
+  ]
+}
